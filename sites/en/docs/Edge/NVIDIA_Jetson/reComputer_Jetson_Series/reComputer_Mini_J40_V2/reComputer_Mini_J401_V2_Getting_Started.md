@@ -14,10 +14,10 @@ aliases:
   - /recomputer_jetson_mini_v2_getting_started
 sku: TBD
 last_update:
-  date: 12/06/2026
+  date: 12/07/2026
   author: TBD
 createdAt: '2026-12-03'
-updatedAt: '2026-12-06'
+updatedAt: '2026-12-07'
 url: https://wiki.seeedstudio.com/jetson/recomputer_j401_mini_v2_getting_started/
 ---
 
@@ -271,7 +271,7 @@ Both configurations share the same compact carrier board and I/O set. Choose the
 | PWR | Green | On | Device is powered |
 | PWR | Green | Off | Device is not powered |
 | ACT | Green | Flashing | SSD access activity |
-| USR | - | - | User-defined |
+| USR | RGB | User-defined | User-configurable RGB LED (Red/Green/Blue) |
 
 For connector pinouts, interface configuration, and expansion instructions, continue to the [Hardware & I/O guide](/jetson/recomputer_j401_mini_v2_hardware_and_interface_usage/).
 
@@ -310,7 +310,7 @@ Prepare the following items before starting:
     <h3>Prepare the Equipment</h3>
     <p className="jetson-product-step-label">Step 2 - Set up the Ubuntu host and cables</p>
 
-    <!-- TODO: Add equipment preparation details -->
+    <p>Connect the USB Type-C cable from the host PC to the USB-C port (labeled DEVICE) on the reComputer Mini J401 v2. Ensure the host PC is running Ubuntu 18.04 or 20.04 with the NVIDIA SDK Manager or command-line flashing tools installed.</p>
 
   </div>
 </section>
@@ -321,7 +321,15 @@ Prepare the following items before starting:
     <h3>Enter Force Recovery Mode</h3>
     <p className="jetson-product-step-label">Step 3 - Connect the DEVICE port and verify the USB ID</p>
 
-    <!-- TODO: Add recovery mode instructions -->
+    <p>To enter Force Recovery Mode:</p>
+    <ol>
+      <li>Power off the reComputer Mini J401 v2.</li>
+      <li>Connect the USB Type-C cable from the host PC to the USB-C port on the device.</li>
+      <li>Press and hold the <strong>Recovery</strong> button (SW1).</li>
+      <li>While holding the Recovery button, connect power to the device.</li>
+      <li>Keep holding the Recovery button for 2-3 seconds after power-on, then release it.</li>
+      <li>On the host PC, verify the device is detected by running <code>lsusb</code> and looking for NVIDIA Corporation (ID <code>0955:</code>).</li>
+    </ol>
 
   </div>
 </section>
