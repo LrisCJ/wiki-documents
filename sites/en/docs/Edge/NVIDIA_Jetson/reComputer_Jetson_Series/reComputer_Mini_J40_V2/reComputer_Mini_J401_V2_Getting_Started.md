@@ -125,12 +125,12 @@ Both configurations share the same compact carrier board and I/O set. Choose the
     <tr>
       <td rowSpan={2}>Video</td>
       <td>Encoder</td>
-      <td>1x 4K60 (H.265), 3x 4K30, 6x 1080p60, 12x 1080p30</td>
-      <td>1080p30 (1-2 CPU cores)</td>
+      <td>1x 8K30 (H.265), 2x 4K60 (H.265), 4x 4K30, 9x 1080p60, 18x 1080p30</td>
+      <td>1080p30 (1-2 CPU cores); 1x 4K60 (H.265), 3x 4K30, 6x 1080p60, 12x 1080p30</td>
     </tr>
     <tr>
       <td>Decoder</td>
-      <td>1x 8K30 (H.265), 2x 4K60, 4x 4K30, 9x 1080p60, 18x 1080p30</td>
+      <td>1x 8K30 (H.265), 2x 4K60 (H.265), 4x 4K30, 9x 1080p60, 18x 1080p30</td>
       <td>1x 4K60 (H.265), 2x 4K30, 5x 1080p60, 11x 1080p30</td>
     </tr>
     <tr>
@@ -144,7 +144,7 @@ Both configurations share the same compact carrier board and I/O set. Choose the
     </tr>
     <tr>
       <td>Expansion</td>
-      <td colSpan={2}>1x M.2 Key M (2280) NVMe SSD - 128 GB included</td>
+      <td colSpan={2}>1x M.2 Key M (2242) NVMe SSD - 128 GB included</td>
     </tr>
     <tr>
       <td rowSpan={12}>I/O</td>
@@ -196,12 +196,12 @@ Both configurations share the same compact carrier board and I/O set. Choose the
       <td colSpan={2}>1x RTC (2-pin)</td>
     </tr>
     <tr>
-      <td rowSpan={2}>Expansion</td>
+      <td>Expansion</td>
       <td>M.2 Key E</td>
       <td colSpan={2}>Wi-Fi / Bluetooth module (included)</td>
     </tr>
     <tr>
-      <td>LED</td>
+      <td colSpan={2}>LED</td>
       <td colSpan={2}>3x LED (ACT / USR / PWR)</td>
     </tr>
     <tr>
