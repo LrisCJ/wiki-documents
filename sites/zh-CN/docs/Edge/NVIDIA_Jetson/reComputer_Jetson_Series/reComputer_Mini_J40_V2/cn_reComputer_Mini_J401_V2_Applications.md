@@ -14,10 +14,10 @@ aliases:
   - /recomputer_jetson_mini_v2_applications
 sku: TBD
 last_update:
-  date: 12/07/2026
+  date: 12/14/2026
   author: TBD
 createdAt: '2026-12-07'
-updatedAt: '2026-12-07'
+updatedAt: '2026-12-14'
 url: https://wiki.seeedstudio.com/jetson/recomputer_j401_mini_v2_applications/
 ---
 
@@ -30,40 +30,13 @@ import {miniJ40V2DocNav} from '@site/src/data/jetson/productDocNavigation';
 
 <div className="jetson-product-page">
 
-<p>探索将 reComputer Mini J401 v2 硬件与可部署的边缘 AI 工作流相结合的应用示例。紧凑的外形和丰富的 I/O 使其适用于各种边缘 AI 部署场景。</p>
-
-## 应用示例
-
-<!-- TODO: Add application examples -->
-
-<div className="jetson-product-application-grid">
-  <!-- TODO: Add application cards -->
+<div style={{ textAlign: 'center', padding: '80px 20px' }}>
+  <h2 style={{ fontSize: '2rem', color: '#76b900', marginBottom: '16px' }}>🎉 敬请期待</h2>
+  <p style={{ fontSize: '1.25rem', color: '#666', maxWidth: '500px', margin: '0 auto' }}>
+    我们正在为 reComputer Mini J401 v2 准备真实的边缘 AI 应用案例和性能基准测试数据。
+    请持续关注 — 新的教程和部署指南将很快在此发布。
+  </p>
 </div>
-
-## 性能基准测试
-
-<!-- TODO: Add benchmark data -->
-
-<div className="jetson-product-table-wrap">
-<table>
-  <thead>
-    <tr>
-      <th>模型</th>
-      <th>框架</th>
-      <th>精度</th>
-      <th>FPS (J4012 v2)</th>
-      <th>FPS (J3011 v2)</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr><td>TBD</td><td>TBD</td><td>TBD</td><td>TBD</td><td>TBD</td></tr>
-  </tbody>
-</table>
-</div>
-
-## 技术支持与产品讨论
-
-感谢您选择我们的产品！我们为您提供多种支持方式，确保您在使用我们的产品时获得流畅的体验。
 
 <div className="button_tech_support_container">
   <a href="https://forum.seeedstudio.com/" className="button_forum"></a>
