@@ -1,23 +1,23 @@
 ---
 draft: true
-description: Applications for reComputer Mini J401 v2
+description: reComputer Mini J401 v2 Applications
 title: reComputer Mini J401 v2 Applications
 keywords:
   - reComputer Mini
   - J401
   - v2
-  - Applications
-  - Edge AI
+  - applications
+  - edge AI
 image: https://media-cdn.seeedstudio.com/media/catalog/product/cache/bb49d3ec4ee05b6f018e93f896b8a25d/placeholder.jpg
 slug: /jetson/recomputer_j401_mini_v2_applications
 aliases:
   - /recomputer_jetson_mini_v2_applications
 sku: TBD
 last_update:
-  date: 12/07/2026
+  date: 12/14/2026
   author: TBD
 createdAt: '2026-12-07'
-updatedAt: '2026-12-07'
+updatedAt: '2026-12-14'
 url: https://wiki.seeedstudio.com/jetson/recomputer_j401_mini_v2_applications/
 ---
 
@@ -30,40 +30,13 @@ import {miniJ40V2DocNav} from '@site/src/data/jetson/productDocNavigation';
 
 <div className="jetson-product-page">
 
-<p>Explore application examples that combine reComputer Mini J401 v2 hardware with deployable edge AI workflows. The compact form factor and rich I/O make it suitable for a wide range of edge AI deployment scenarios.</p>
-
-## Application Examples
-
-<!-- TODO: Add application examples -->
-
-<div className="jetson-product-application-grid">
-  <!-- TODO: Add application cards -->
+<div style={{ textAlign: 'center', padding: '80px 20px' }}>
+  <h2 style={{ fontSize: '2rem', color: '#76b900', marginBottom: '16px' }}>🎉 Coming Soon</h2>
+  <p style={{ fontSize: '1.25rem', color: '#666', maxWidth: '500px', margin: '0 auto' }}>
+    We are preparing real-world edge AI application examples and benchmark data for the reComputer Mini J401 v2.
+    Stay tuned — new tutorials and deployment guides will be published here soon.
+  </p>
 </div>
-
-## Benchmarks
-
-<!-- TODO: Add benchmark data -->
-
-<div className="jetson-product-table-wrap">
-<table>
-  <thead>
-    <tr>
-      <th>Model</th>
-      <th>Framework</th>
-      <th>Precision</th>
-      <th>FPS (J4012 v2)</th>
-      <th>FPS (J3011 v2)</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr><td>TBD</td><td>TBD</td><td>TBD</td><td>TBD</td><td>TBD</td></tr>
-  </tbody>
-</table>
-</div>
-
-## Tech Support & Product Discussion
-
-Thank you for choosing our products! We are here to provide you with different support to ensure that your experience with our products is as smooth as possible.
 
 <div className="button_tech_support_container">
   <a href="https://forum.seeedstudio.com/" className="button_forum"></a>
