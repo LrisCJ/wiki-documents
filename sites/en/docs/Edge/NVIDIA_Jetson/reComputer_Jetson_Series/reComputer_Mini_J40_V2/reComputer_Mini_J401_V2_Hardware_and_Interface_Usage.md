@@ -114,9 +114,8 @@ import {miniJ40V2DocNav} from '@site/src/data/jetson/productDocNavigation';
       <td>1x M.2 Key E (2230) PCIe + USB for Wi-Fi / Bluetooth module (included)</td>
     </tr>
     <tr>
-      <td>EEPROM</td>
-      <td>1x EEPROM (2Kbit, I2C address 0x57)</td>
-      <td>Carrier board configuration EEPROM</td>
+      <td colSpan={2}>EEPROM</td>
+      <td>1x EEPROM (2Kbit, FT24C02A, I2C address 0x57) — Carrier board configuration</td>
     </tr>
     <tr>
       <td rowSpan={2}>Buttons</td>
@@ -128,25 +127,25 @@ import {miniJ40V2DocNav} from '@site/src/data/jetson/productDocNavigation';
       <td>1x Recovery button</td>
     </tr>
     <tr>
-      <td rowSpan={2}>Power</td>
+      <td>Power</td>
       <td>Input</td>
       <td>9-20 V DC via XT30 connector</td>
     </tr>
     <tr>
-      <td>LED</td>
+      <td colSpan={2}>LED</td>
       <td>3x LED (PWR / ACT / RGB USR)</td>
     </tr>
     <tr>
-      <td>Dimensions (WxDxH)</td>
-      <td colSpan={2}>63 mm x 95 mm x 56 mm</td>
+      <td colSpan={2}>Dimensions (WxDxH)</td>
+      <td>63 mm x 95 mm x 56 mm</td>
     </tr>
     <tr>
-      <td>Weight</td>
-      <td colSpan={2}>380 g</td>
+      <td colSpan={2}>Weight</td>
+      <td>380 g</td>
     </tr>
     <tr>
-      <td>Installation</td>
-      <td colSpan={2}>Desk, DIN-Rail</td>
+      <td colSpan={2}>Installation</td>
+      <td>Desk, DIN-Rail</td>
     </tr>
   </tbody>
 </table>
