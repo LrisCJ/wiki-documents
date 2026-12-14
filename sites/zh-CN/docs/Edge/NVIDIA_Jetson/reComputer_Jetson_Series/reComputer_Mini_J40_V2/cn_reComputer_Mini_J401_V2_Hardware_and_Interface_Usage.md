@@ -114,9 +114,8 @@ import {miniJ40V2DocNav} from '@site/src/data/jetson/productDocNavigation';
       <td>1x M.2 Key E (2230) PCIe + USB Wi-Fi / 蓝牙模块（标配）</td>
     </tr>
     <tr>
-      <td>EEPROM</td>
-      <td>1x EEPROM（2Kbit，I2C 地址 0x57）</td>
-      <td>载板配置 EEPROM</td>
+      <td colSpan={2}>EEPROM</td>
+      <td>1x EEPROM（2Kbit, FT24C02A, I2C 地址 0x57）— 载板配置 EEPROM</td>
     </tr>
     <tr>
       <td rowSpan={2}>按钮</td>
@@ -128,25 +127,25 @@ import {miniJ40V2DocNav} from '@site/src/data/jetson/productDocNavigation';
       <td>1x 恢复按钮</td>
     </tr>
     <tr>
-      <td rowSpan={2}>电源</td>
+      <td>电源</td>
       <td>输入</td>
       <td>9-20 V DC，XT30 接口</td>
     </tr>
     <tr>
-      <td>LED</td>
+      <td colSpan={2}>LED</td>
       <td>3x LED（PWR / ACT / RGB USR）</td>
     </tr>
     <tr>
-      <td>尺寸（宽 x 深 x 高）</td>
-      <td colSpan={2}>63 mm x 95 mm x 56 mm</td>
+      <td colSpan={2}>尺寸（宽 x 深 x 高）</td>
+      <td>63 mm x 95 mm x 56 mm</td>
     </tr>
     <tr>
-      <td>重量</td>
-      <td colSpan={2}>380 g</td>
+      <td colSpan={2}>重量</td>
+      <td>380 g</td>
     </tr>
     <tr>
-      <td>安装方式</td>
-      <td colSpan={2}>桌面、DIN 导轨</td>
+      <td colSpan={2}>安装方式</td>
+      <td>桌面、DIN 导轨</td>
     </tr>
   </tbody>
 </table>
@@ -545,7 +544,7 @@ import {miniJ40V2DocNav} from '@site/src/data/jetson/productDocNavigation';
   <tbody>
     <tr><td>输入电压</td><td>9-20 V DC</td></tr>
     <tr><td>连接器</td><td>XT30</td></tr>
-    <tr><td>典型功耗</td><td>10-40 W（取决于模块）</td></tr>
+    <tr><td>典型功耗</td><td>10-40 W（���决于模块）</td></tr>
   </tbody>
 </table>
 </div>
