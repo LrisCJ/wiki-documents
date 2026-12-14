@@ -125,12 +125,12 @@ import {miniJ40V2DocNav} from '@site/src/data/jetson/productDocNavigation';
     <tr>
       <td rowSpan={2}>视频</td>
       <td>编码器</td>
-      <td>1x 4K60 (H.265), 3x 4K30, 6x 1080p60, 12x 1080p30</td>
-      <td>1080p30 (1-2 CPU 核心)</td>
+      <td>1x 8K30 (H.265), 2x 4K60 (H.265), 4x 4K30, 9x 1080p60, 18x 1080p30</td>
+      <td>1080p30 (1-2 CPU 核心); 1x 4K60 (H.265), 3x 4K30, 6x 1080p60, 12x 1080p30</td>
     </tr>
     <tr>
       <td>解码器</td>
-      <td>1x 8K30 (H.265), 2x 4K60, 4x 4K30, 9x 1080p60, 18x 1080p30</td>
+      <td>1x 8K30 (H.265), 2x 4K60 (H.265), 4x 4K30, 9x 1080p60, 18x 1080p30</td>
       <td>1x 4K60 (H.265), 2x 4K30, 5x 1080p60, 11x 1080p30</td>
     </tr>
     <tr>
@@ -144,7 +144,7 @@ import {miniJ40V2DocNav} from '@site/src/data/jetson/productDocNavigation';
     </tr>
     <tr>
       <td>扩展</td>
-      <td colSpan={2}>1x M.2 Key M (2280) NVMe SSD - 128 GB（标配）</td>
+      <td colSpan={2}>1x M.2 Key M (2242) NVMe SSD - 128 GB（标配）</td>
     </tr>
     <tr>
       <td rowSpan={12}>I/O 接口</td>
@@ -196,12 +196,12 @@ import {miniJ40V2DocNav} from '@site/src/data/jetson/productDocNavigation';
       <td colSpan={2}>1x RTC（2 针）</td>
     </tr>
     <tr>
-      <td rowSpan={2}>扩展</td>
+      <td>扩展</td>
       <td>M.2 Key E</td>
       <td colSpan={2}>Wi-Fi / 蓝牙模块（标配）</td>
     </tr>
     <tr>
-      <td>LED</td>
+      <td colSpan={2}>LED</td>
       <td colSpan={2}>3x LED（ACT / USR / PWR）</td>
     </tr>
     <tr>
